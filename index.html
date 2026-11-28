@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Todo List</title>
+    <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 550px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #263b5e;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 15px;
+            margin-bottom: 12px;
+        }
+
+        button {
+            padding: 11px 16px;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 14px;
+            margin: 4px;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+
+        .create-btn {
+            background: #263b5e;
+            color: white;
+            width: 100%;
+        }
+
+        .add-btn {
+            background: #287c69;
+            color: white;
+            width: 100%;
+        }
+
+        .reset-btn {
+            background: #d9534f;
+            color: white;
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .edit-btn {
+            background: #e5a33b;
+            color: white;
+        }
+
+        .delete-btn {
+            background: #d9534f;
+            color: white;
+        }
+
+        h2 {
+            color: #263b5e;
+            margin: 20px 0 10px;
+        }
+
+        ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        li {
+            background: #f1f4f8;
+            padding: 12px;
+            margin-bottom: 10px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .task-text {
+            flex: 1;
+            overflow-wrap: anywhere;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .empty {
+            text-align: center;
+            color: #888;
+            padding: 15px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 18px;
+            }
+
+            li {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My Todo List</h1>
+
+        <p class="subtitle">
+            Organize Your Daily Tasks
+        </p>
+
+        <input
+            type="text"
+            id="listName"
+            placeholder="Enter your list name"
+        >
+
+        <button class="create-btn" id="createBtn">
+            Create New List
+        </button>
+
+        <h2 id="heading">My Tasks</h2>
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new task"
+        >
+
+        <button class="add-btn" id="addBtn">
+            Add Task
+        </button>
+
+        <ul id="taskList">
+            <li class="empty">No tasks added yet!</li>
+        </ul>
+
+        <button class="reset-btn" id="resetBtn">
+            Reset Entire List
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
